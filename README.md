@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Hari-0210/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Hari-0210/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Hari-0210/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Hari-0210/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Hari-0210/leetcode/tree/master/0509-fibonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Hari-0210/leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [3321-type-of-triangle](https://github.com/Hari-0210/leetcode/tree/master/3321-type-of-triangle) |
@@ -276,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Hari-0210/leetcode/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Hari-0210/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
